@@ -1,0 +1,216 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f4f8;
+}
+
+/* HEADER */
+
+header {
+  background: #1f3b67;
+  color: white;
+  padding: 15px 40px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+nav {
+  display: flex;
+  gap: 10px;
+}
+
+nav button {
+  background: #35598f;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+nav button:hover {
+  background: #4c74b4;
+}
+
+
+
+/* MAIN LAYOUT */
+
+.container {
+  max-width: 1200px;
+  margin: 30px auto;
+
+  display: grid;
+  grid-template-columns: 350px 1fr;
+
+  gap: 30px;
+  padding: 0 20px;
+}
+
+
+
+/* CARD */
+
+.card {
+  background: rgb(255, 255, 255);
+  border-radius: 20px;
+  padding: 25px;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+
+
+/* FORM */
+
+.form-card h2 {
+  margin-top: 0;
+  color: #2b2b2b;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+
+  border: 1px solid #d6d6d6;
+  border-radius: 10px;
+
+  font-size: 15px;
+  box-sizing: border-box;
+
+  background: #f9fafc;
+}
+
+textarea {
+  resize: none;
+}
+
+
+
+/* ADD BUTTON */
+
+.add-btn {
+  width: 100%;
+  margin-top: 18px;
+
+  background: #2f6fed;
+  color: white;
+
+  border: none;
+  padding: 14px;
+
+  border-radius: 12px;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.add-btn:hover {
+  background: #1f5bd1;
+}
+
+
+
+/* MELDINGER */
+
+.messages-card h2 {
+  margin-top: 0;
+  color: #2b2b2b;
+}
+
+.message {
+  background: #c8ccd6;
+
+  border-radius: 18px;
+
+  padding: 20px;
+  margin-bottom: 20px;
+
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+
+  border-left: 6px solid #ff4d8d;
+}
+
+.message h3 {
+  margin: 0;
+  color: #333;
+}
+
+.message p {
+  color: #000000;
+  margin: 10px 0;
+}
+
+.message small {
+  color: rgb(0, 0, 0);
+}
+
+
+
+/* BUTTONS */
+
+.actions {
+  margin-top: 15px;
+
+  display: flex;
+  gap: 10px;
+}
+
+.edit-btn {
+  background: #f7c948;
+  border: none;
+
+  padding: 10px 18px;
+  border-radius: 10px;
+
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.edit-btn:hover {
+  background: #e6b72f;
+}
+
+.delete-btn {
+  background: #ff5b5b;
+  color: white;
+
+  border: none;
+
+  padding: 10px 18px;
+  border-radius: 10px;
+
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.delete-btn:hover {
+  background: #e64545;
+}
+
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+}

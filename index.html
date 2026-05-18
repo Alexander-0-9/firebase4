@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Oppslagstavle</title><link rel="stylesheet" href="style.css">
+
+  
+  
+</head>
+<body>
+
+  <h1> Oppslagstavle med Firebase</h1>
+
+  <div class="container">
+
+    <!-- Form -->
+    <div class="card">
+      <h2>Legg til melding</h2>
+
+      <input type="text" id="title" placeholder="Tittel">
+
+      <textarea id="content" rows="5" placeholder="Skriv melding..."></textarea>
+
+      <input type="date" id="date">
+
+      <button class="add-btn" onclick="saveMessage()">
+        Lagre melding
+      </button>
+    </div>
+
+    <!-- Meldinger -->
+    <div class="card">
+      <h2>Meldinger</h2>
+
+      <div id="messages"></div>
+    </div>
+
+  </div>
+
+  <!-- Firebase -->
+  <script type="module" src="Script.js"></script>
+
+</body>
+</html>
